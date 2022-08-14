@@ -1,5 +1,3 @@
-# Proyecto Integrador
-
 ## Ética y Deontología Profesional
 1)  Si, se ha cometido infracción. Publicando datos privados de personas sin su consentimiento. 
 2) La ley que está siendo vulnerada es la ley de Protección de Datos Personales. Ley (25.326) 
