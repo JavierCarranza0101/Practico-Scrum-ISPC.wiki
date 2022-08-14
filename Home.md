@@ -12,17 +12,17 @@ Articulo 10,este articulo trata sobre el secreto profesional, en este caso el pr
 
 ## Proyecto integrador
 ### Sprint1
-#### Que salio bien
+#### Qué salió bien
 * Pudimos cumplir con la tarea asignada
 * Entre todos nos ayudamos para poder resolver dudas que nos fueron
 surgiendo a medida que realizábamos las actividades
-#### Que podemos mejorar
+#### Qué podemos mejorar
 * Fijar plazos y objetivos comunes, para que cada uno sepa cuál es su
 papel en el proyecto común.
-* La organizacion y coordinación del grupo. Algunos integrantes estaban atrasados y no pudieron acoplarse y terminar la tarea.
-#### Plan de accion
-* Pautar días y horarios para comunicarnos atreves de alguna plataforma
-donde podamos interactuar todo juntos y en el mismo momento. Asi
-tambien nos conoceriamos un poco mejor
+* La organización y coordinación del grupo. Algunos integrantes estaban atrasados y no pudieron acoplarse y terminar la tarea.
+#### Plan de acción
+* Pautar días y horarios para comunicarnos a través de alguna plataforma
+donde podamos interactuar todo juntos y en el mismo momento. Así
+también nos conoceríamos un poco mejor
 
 **La tarea que realizamos fue muy exigente pero muy interesante para integrar todos los conocimientos y ponerlos en practica. El equipo funciono como un apoyo para resolver dudas, y motivarnos a finalizar la tarea.**
