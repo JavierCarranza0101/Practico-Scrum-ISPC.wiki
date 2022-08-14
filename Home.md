@@ -24,3 +24,5 @@ papel en el proyecto común.
 * Pautar días y horarios para comunicarnos atreves de alguna plataforma
 donde podamos interactuar todo juntos y en el mismo momento. Asi
 tambien nos conoceriamos un poco mejor
+
+**La tarea que realizamos fue muy exigente pero muy interesante para integrar todos los conocimientos y ponerlos en practica. El equipo funciono como un apoyo para resolver dudas, y motivarnos a finalizar la tarea.**
