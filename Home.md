@@ -21,6 +21,6 @@ surgiendo a medida que realizábamos las actividades
 papel en el proyecto común.
 * La organizacion y coordinación del grupo. Algunos integrantes estaban atrasados y no pudieron acoplarse y terminar la tarea.
 #### Plan de accion
-Pautar días y horarios para comunicarnos atreves de alguna plataforma
+* Pautar días y horarios para comunicarnos atreves de alguna plataforma
 donde podamos interactuar todo juntos y en el mismo momento. Asi
 tambien nos conoceriamos un poco mejor
